@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ultimate Age & Life Stats Calculator</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1><i class="fas fa-cake-candles"></i> Ultimate Age Calculator</h1>
+      <p>Discover your age in various measurements and interesting life statistics</p>
+    </header>
+
+    <div class="input-card card">
+      <div class="input-wrapper">
+        <input type="date" id="date-input" />
+        <button id="calc-age-btn">
+          <i class="fas fa-calculator"></i> Calculate
+        </button>
+      </div>
+      <p id="error-msg"></p>
+    </div>
+
+    <!-- Age Results -->
+    <div class="age-results card">
+      <h2><i class="fas fa-clock"></i> Your Age</h2>
+      <div class="output-wrapper">
+        <div class="time-block">
+          <span id="years" class="time-value">-</span>
+          <p class="time-label">Years</p>
+        </div>
+        <div class="time-block">
+          <span id="months" class="time-value">-</span>
+          <p class="time-label">Months</p>
+        </div>
+        <div class="time-block">
+          <span id="days" class="time-value">-</span>
+          <p class="time-label">Days</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats Sections -->
+    <div class="stats-grid">
+      <!-- Life Stats -->
+      <div class="stats-card card">
+        <div class="card-header">
+          <i class="fas fa-heart-pulse"></i>
+          <h2>Life Stats</h2>
+        </div>
+        <div class="card-content">
+          <div class="stat-item">
+            <span class="stat-label">Exact Age:</span>
+            <span id="exactAge" class="stat-value">-</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Total Days:</span>
+            <span id="totalDays" class="stat-value">-</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Total Weeks:</span>
+            <span id="totalWeeks" class="stat-value">-</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Total Hours:</span>
+            <span id="totalHours" class="stat-value">-</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Total Minutes:</span>
+            <span id="totalMinutes" class="stat-value">-</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Total Seconds:</span>
+            <span id="totalSeconds" class="stat-value">-</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Health Stats -->
+      <div class="stats-card card">
+        <div class="card-header">
+          <i class="fas fa-heart"></i>
+          <h2>Health Fun Facts</h2>
+        </div>
+        <div class="card-content">
+          <div class="stat-item">
+            <span class="stat-label">Heartbeats:</span>
+            <span id="heartbeats" class="stat-value">-</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Breaths Taken:</span>
+            <span id="breaths" class="stat-value">-</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Steps Taken:</span>
+            <span id="steps" class="stat-value">-</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Sleep Hours:</span>
+            <span id="sleep" class="stat-value">-</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Astronomy Stats -->
+      <div class="stats-card card">
+        <div class="card-header">
+          <i class="fas fa-moon"></i>
+          <h2>Astronomy & Time</h2>
+        </div>
+        <div class="card-content">
+          <div class="stat-item">
+            <span class="stat-label">Born On:</span>
+            <span id="dayOfWeek" class="stat-value">-</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Western Zodiac:</span>
+            <span id="zodiac" class="stat-value">-</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Chinese Zodiac:</span>
+            <span id="chineseZodiac" class="stat-value">-</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Full Moons Seen:</span>
+            <span id="fullMoons" class="stat-value">-</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">Next Birthday:</span>
+            <span id="nextBirthday" class="stat-value">-</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Milestones -->
+      <div class="stats-card card">
+        <div class="card-header">
+          <i class="fas fa-trophy"></i>
+          <h2>Milestones</h2>
+        </div>
+        <div class="card-content">
+          <div class="stat-item">
+            <span class="stat-label">10,000th Day:</span>
+            <span id="day10k" class="stat-value">-</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-label">1 Billion Seconds:</span>
+            <span id="billionSeconds" class="stat-value">-</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <button id="toggle-theme" class="theme-toggle">
+      <i class="fas fa-moon"></i> Toggle Dark Mode
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
